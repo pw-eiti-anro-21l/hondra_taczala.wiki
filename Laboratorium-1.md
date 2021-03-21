@@ -5,6 +5,8 @@ Napisanie programu, który pozwoli sterowanie żółwiem ,,turtlesim" za pomocą
 # Struktura programu:
 
 ### Program składa się z plików:
-maneuver.py - plik główny, odpowiedzialny za działanie całego programu i łączenie pozostałych plików
+maneuver.py - Plik główny, odpowiedzialny za działanie całego programu i łączenie pozostałych plików.
 <br/>
-turtleSpeed.py - plik zawierający klasę TurtleSpeed, która odpowiada za zarządzanie parametrami prędkości i obrotu żółwia.
+turtleSpeed.py - Plik zawierający klasę TurtleSpeed, która odpowiada za zarządzanie parametrami prędkości i obrotu żółwia.
+<br/>
+parameter.py - Plik odpowiedzialny za zarządzanie parametrami.
