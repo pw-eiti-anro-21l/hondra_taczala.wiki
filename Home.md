@@ -2,6 +2,6 @@
 ###  Hondra Piotr
 ###  Michał Taczała
 
-## Laboratoria:
+# Laboratoria:
 [Laboratorium 1](https://github.com/pw-eiti-anro-21l/hondra_taczala/wiki/Laboratorium-1)
 
