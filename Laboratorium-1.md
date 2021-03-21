@@ -2,10 +2,12 @@
 
 Napisanie programu, który pozwoli sterowanie żółwiem ,,turtlesim" za pomocą wybranych klawiszy ustalanych za pomocą rosparam.
 
-# Użycie:
+# Włączenie programu:
 Program działa przy włączonych równocześnie plikach turtlesim z paczki turtlesim i move z paczki turtle_maneuver.
-Możemy je włączyć razem używając komendy:
-# KOMENDA DO WPISANIA
+### Możemy je włączyć razem używając komendy:
+
+ros2 launch turtle_maneuvering test_params.launch.py
+(wymaga wcześniejszej komendy ,,. install.setup/bash" w głównym folderze)
 
 # Struktura programu:
 
