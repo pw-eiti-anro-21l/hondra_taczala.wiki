@@ -5,7 +5,7 @@ Napisanie programu, który pozwoli sterowanie żółwiem ,,turtlesim" za pomocą
 # Użycie:
 Program działa przy włączonych równocześnie plikach turtlesim z paczki turtlesim i move z paczki turtle_maneuver.
 Możemy je włączyć razem używając komendy:
-### KOMENDA DO WPISANIA
+# KOMENDA DO WPISANIA
 
 # Struktura programu:
 
