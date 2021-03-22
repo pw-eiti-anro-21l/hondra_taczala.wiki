@@ -7,7 +7,8 @@ Program działa przy włączonych równocześnie plikach turtlesim z paczki turt
 ### Możemy je włączyć razem używając komendy:
 
 `ros2 launch turtle_maneuvering test_params.launch.py`
-
+### Zmiana parametrów:
+Domyślnie parametry wczytywane są z pliku o ścieżce `config/params.yaml`, gdzie możemy je edytować. Parametry można ustawiać również przy pomocy `ros2 param set /keyboard_param_node <PARAMETR> <klawisz>`, gdzie do PARAMETRÓW należy {up, down, left, right}
 # Struktura programu:
 
 ### Program składa się z plików:
