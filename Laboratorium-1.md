@@ -24,4 +24,4 @@ keyboard_param_node - węzeł wysyłający parametry
 <br/>
 turtlesim - węzeł z żółwiem turtlesim
 
-![rat_graph](https://i.imgur.com/QZWLZub.png)
+![rqt_graph](https://i.imgur.com/QZWLZub.png)
