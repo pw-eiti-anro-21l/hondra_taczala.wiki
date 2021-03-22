@@ -20,3 +20,5 @@ parameter.py - Plik odpowiedzialny za zarządzanie parametrami.
 
 # Użyte węzły:
 minimal_publisher - węzeł wysyłający obiekty typu Twist, pozwalający na nadawanie żółwiowi zadanych parametrów prędkości
+keyboard_param_node - węzeł wysyłający parametry
+turtlesim - węzeł z żółwiem turtlesim
