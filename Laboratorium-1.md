@@ -23,3 +23,5 @@ minimal_publisher - węzeł wysyłający obiekty typu Twist, pozwalający na nad
 keyboard_param_node - węzeł wysyłający parametry
 <br/>
 turtlesim - węzeł z żółwiem turtlesim
+
+![rat_graph](https://imgur.com/a/QNtFgaf)
