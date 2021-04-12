@@ -24,5 +24,5 @@ W pliku urdf_model/resource/dhparameters.yaml, zmieniamy wartości a3 i d1.
 
 ![rqt_graph](https://i.imgur.com/yKTdSoF.png)
 
-## Działający robot:
+## Działający robot o parametrach d1 = 3, a3 = 2:
 ![robot](https://imgur.com/0aK0h1A.png)
