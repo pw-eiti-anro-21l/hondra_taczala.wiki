@@ -3,10 +3,12 @@
 
 
 # Włączanie programu:
+Budujemy paczkę za pomocą komendy:
+colcon build --symlink-install --packages-select urdf_model source install/setup.bash
 ### Nieruchome stawy
 nie zrealizowano :(
 ### Ruchome stawy
-`ros2 launch urdf_model urdf_model.launch.py`
+`ros2 launch urdf_model urdf_model.launch.py` - włącza zarówno rviza jak i napisany program.
 
 
 # Struktura programu:
