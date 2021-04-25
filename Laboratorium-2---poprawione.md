@@ -4,7 +4,7 @@
 
 # Włączanie programu:
 Budujemy paczkę za pomocą komendy:
-`colcon build --symlink-install --packages-select urdf_model; source install/setup.bash`
+`colcon build --symlink-install --packages-select urdf_model;source install/setup.bash`
 ### Nieruchome stawy
 `ros2 launch model fixed.launch.py`
 ### Ruchome stawy
