@@ -9,7 +9,7 @@ Budujemy paczkę za pomocą komendy:
 `ros2 launch model fixed.launch.py`
 ### Ruchome stawy
 `ros2 launch model move.launch.py` - włącza zarówno rviza jak i napisany program, ale do działania musimy jeszcze włączyć GUI.
-###GUI do ruchomych stawów:
+### GUI do ruchomych stawów:
 `ros2 launch model gui.launch.py`
 
 
