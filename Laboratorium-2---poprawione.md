@@ -6,23 +6,25 @@
 Budujemy paczkę za pomocą komendy:
 colcon build --symlink-install --packages-select urdf_model source install/setup.bash
 ### Nieruchome stawy
-nie zrealizowano :(
+ros2 launch model fixed.launch.py
 ### Ruchome stawy
-`ros2 launch urdf_model urdf_model.launch.py` - włącza zarówno rviza jak i napisany program.
+ros2 launch model move.launch.py - włącza zarówno rviza jak i napisany program, ale do działania musimy jeszcze włączyć GUI.
+###GUI do ruchomych stawów:
+ros2 launch model gui.launch.py
 
 
 # Struktura programu:
 ### Program składa się z plików:
-`urdf_creator.py`: skrypt realizujący konwersje parametrów z notacji Denavita-Hartenberga oraz tworzenie pliku urdf <br>
-`state_publisher.py`: skrypt publikujący na temacie `joint_states`.
-Plik state_publisher.py składa się z funkcji urdfCreator(), która używając podanych parametrów w parameters.yaml, buduje plik urdf Robota.
-Następnie klasa StatePublisher, zmienia kąty obrotu jointów.
+setParameters.py - na podstawie parametrów z pliku model_link_params.yaml tworzy plik model.yaml z wartościami z których będzie zbudowany plik URDF.<br/>
+move.urdf.xacro.xml - plik urdf, korzystający z parametrów z pliku model.yaml i xarco, odpowiadający za robota z ruchomymi stawami.<br/>
+fixed.urdf.xacro.xml - plik urdf, korzystający z parametrów z pliku model.yaml i xarco, odpowiadający za robota z unieruchomionymi stawami.
+
 
 ### Zmiana parametrów:
-W pliku urdf_model/resource/dhparameters.yaml, zmieniamy wartości a3 i d1.
+W pliku model/urdf/model_link_params.yaml, zmieniamy wartości parametrów.
 # RQT:
 
 ![rqt_graph](https://i.imgur.com/yKTdSoF.png)
 
-## Działający robot o parametrach d1 = 3, a3 = 2:
+## Działający robot:
 ![robot](https://imgur.com/0aK0h1A.png)
