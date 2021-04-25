@@ -21,10 +21,10 @@ Budujemy paczkę za pomocą komendy:
 
 
 ### Zmiana parametrów:
-W pliku model/urdf/model_link_params.yaml, zmieniamy wartości parametrów.
+W pliku `model/urdf/model_link_params.yaml`, zmieniamy wartości parametrów.
 # RQT:
 
-![rqt_graph](https://i.imgur.com/yKTdSoF.png)
+![rqt_plot](https://i.imgur.com/OdZHnqc.png)
 
 ## Działający robot:
-![robot](https://imgur.com/0aK0h1A.png)
+![robot](https://i.imgur.com/xHiP7Hb.png)
