@@ -22,5 +22,7 @@ Włączenie programów, liczących pozycje końcówki narzędzia: ros2 launch mo
 ![robot](https://imgur.com/DPBSbdi.png)
 ### Niedziałające RQT-plot
 ![rqt_niedzialające](https://imgur.com/4x5DOIg.png)
+### RQT GRAPH
+![rqt_niedzialające](https://imgur.com/6Mw2TOh.png)
 ### Poprawność działania:
 Dla każdego ustawienia wartości d, theta1, theta2, pozycja końcówki z obu sposobów liczenia za każdym razem jest w tym samym miejscu i pokrywa się z końcówką narzędzia. Niestety przez niedziałający rqt-plot nie byliśmy w stanie tego dokładnie udokumentować
