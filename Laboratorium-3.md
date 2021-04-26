@@ -9,10 +9,10 @@ analitycznie - bez używania biblioteki PyKDL.
 
 
 ## Uruchamianie:
-Zbudowanie paczki: colcon build --symlink-install --packages-select model<br/>
-Włączenie rviza z robotem z ruchomymi stawami: ros2 launch model move.launch.py<br/>
-Włączenie gui: ros2 launch model gui.launch.py<br/>
-Włączenie programów, liczących pozycje końcówki narzędzia: ros2 launch model KDL_NONKDL_RVIZ_launch.py<br/>
+Zbudowanie paczki: colcon build --symlink-install --packages-select model<br/><br/>
+Włączenie rviza z robotem z ruchomymi stawami: ros2 launch model move.launch.py<br/><br/>
+Włączenie gui: ros2 launch model gui.launch.py<br/><br/>
+Włączenie programów, liczących pozycje końcówki narzędzia: ros2 launch model KDL_NONKDL_RVIZ_launch.py<br/><br/>
 
 
 
