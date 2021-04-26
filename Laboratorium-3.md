@@ -9,6 +9,8 @@ analitycznie - bez używania biblioteki PyKDL.
 
 
 ## Uruchamianie:
+Jeżeli chcemy zmienić parametry robota, robimy to w pliku urdf/model_link_params.yaml a następnie uruchamiamy plik model/setParameters.py
+<br/><br/>
 Zbudowanie paczki: colcon build --symlink-install --packages-select model<br/><br/>
 Włączenie rviza z robotem z ruchomymi stawami: ros2 launch model move.launch.py<br/><br/>
 Włączenie gui: ros2 launch model gui.launch.py<br/><br/>
