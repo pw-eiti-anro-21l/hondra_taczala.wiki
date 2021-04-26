@@ -7,12 +7,16 @@ nonkdl.py - czyta wartości parametrów z pliku yaml, i subskrybuje topic joint_
 analitycznie - bez używania biblioteki PyKDL.
 <br/><br/>
 
-Zdjęcie robota z wyznaczaniem pozycji końca narzędzia dwoma sposobami:
 
+## Uruchamianie:
+Zbudowanie paczki: colcon build --symlink-install --packages-select model
+Włączenie rviza z robotem z ruchomymi stawami: ros2 launch model move.launch.py
+Włączenie gui: ros2 launch model gui.launch.py
+Włączenie programów, liczących pozycje końcówki narzędzia: ros2 launch model KDL_NONKDL_RVIZ_launch.py
 
 
 
 ## Działający robot z pozycją końcówki obliczaną dwoma sposobami:
-![robot](https://imgur.com/a/4ctzTBb.png)
+![robot](https://imgur.com/a/4ctzTBb)
 ### Niedziałające RQT-plot
 ![rqt_niedzialające](https://imgur.com/4x5DOIg.png)
