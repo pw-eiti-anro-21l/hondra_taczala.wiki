@@ -19,7 +19,7 @@ Włączenie programów, liczących pozycje końcówki narzędzia: ros2 launch mo
 
 
 ## Działający robot z pozycją końcówki obliczaną dwoma sposobami:
-![robot](https://imgur.com/Z4IzaPp.png)
+![robot](https://imgur.com/DPBSbdi.png)
 ### Niedziałające RQT-plot
 ![rqt_niedzialające](https://imgur.com/4x5DOIg.png)
 ### Poprawność działania:
