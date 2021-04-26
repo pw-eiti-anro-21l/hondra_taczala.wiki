@@ -13,6 +13,6 @@ Zdjęcie robota z wyznaczaniem pozycji końca narzędzia dwoma sposobami:
 
 
 ## Działający robot z pozycją końcówki obliczaną dwoma sposobami:
-![robot](https://imgur.com/a/4ctzTBb.png)
+
 ### Niedziałające RQT-plot
 ![rqt_niedzialające](https://imgur.com/4x5DOIg.png)
