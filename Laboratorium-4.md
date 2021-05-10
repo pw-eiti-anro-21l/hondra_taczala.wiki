@@ -39,6 +39,6 @@ Przebiegi funkcją sklejaną:
 ![y](https://i.imgur.com/ykZSd4l.png)
 ![x](https://i.imgur.com/nT3zQyY.png)
 ## WAŻNE
-### Powyżej zostały przedstawione wykresy dla wartości X,Y,Z. Wartości odpowiadające za obrót(roll, pitch, yaw) są publikowane za pomocą kwaternionu, który nie pokazuje liniowości lub nieliniowości funkcji i ciężko z niego cokolwiek odczytać.
+### Powyżej zostały przedstawione wykresy dla wartości X,Y,Z. Wartości odpowiadające za obrót(roll, pitch, yaw) są publikowane za pomocą kwaternionu, który nie pokazuje liniowości lub nieliniowości funkcji i ciężko z niego cokolwiek odczytać, więc nie zostały tutaj uwzględnione.
 ### Wygląd w RVIZIE
 ![sciezka michau](https://i.imgur.com/K5dTwHQ.png)
