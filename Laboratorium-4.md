@@ -29,6 +29,9 @@ ros2 run model ointClient <x> <y> <z> <roll> <pitch> <yaw> <time> <option> <vers
 ros2 run model ointServer 
 <br/>
 Następnie w RVIZ włączamy lub wyłączamy różne topici w zależności od potrzeb.<br>
+Liniowe przebiegi analogiczne jak wyżej.
+<br/>
+Przebiegi funkcją sklejaną:
 ![z](https://i.imgur.com/ixACFTM.png)
 ![y](https://i.imgur.com/ykZSd4l.png)
 ![x](https://i.imgur.com/nT3zQyY.png)
