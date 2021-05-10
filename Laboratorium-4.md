@@ -9,12 +9,12 @@ Client: `ros2 run model client [translation first_rot second_rot time interpol_t
 ![trajektoria jint](https://i.imgur.com/RcANOoN.png)
 
 ![translation](https://i.imgur.com/6eCnl9U.png)
-
 ![first_rotation](https://i.imgur.com/hCo4Bfn.png)
+![second_rotation](https://i.imgur.com/kiRWwSf.png)
+
 ![first_translation](https://i.imgur.com/Uc20ovj.png)
 ![translation](https://i.imgur.com/DI2MzHd.png)
 ![second_translation](https://i.imgur.com/GB6bKJw.png)
-![second_rotation](https://i.imgur.com/kiRWwSf.png)
 
 ## OINT
 ### Uruchomienie:
