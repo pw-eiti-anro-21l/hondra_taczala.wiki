@@ -29,3 +29,4 @@ Następnie w RVIZ włączamy lub wyłączamy różne topici w zależności od po
 ![translation](https://i.imgur.com/DI2MzHd.png)
 ![second_translation](https://i.imgur.com/GB6bKJw.png)
 ![second_rotation](https://i.imgur.com/kiRWwSf.png)
+![sciezka michau](https://i.imgur.com/K5dTwHQ.png)
