@@ -9,4 +9,5 @@ ros2 launch model move
 ros2 run model ointClient <x> <y> <z> <roll> <pitch> <yaw> <time> <option> <version> 
 <br/>
 //gdzie option="linear" lub "non-linear", a version = 1 lub 2
+<br/>
 ros2 run model ointServer 
