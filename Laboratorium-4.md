@@ -1,0 +1,12 @@
+# LABORATORIUM 4 - INTERPOLACJA
+
+## OINT
+### Uruchomienie:
+w folderze głównym: . install/setup.bash
+następnie:
+ros2 launch model move
+### W kolejnych konsolach po użyciu source, włączamy następujące komendy:
+ros2 run model ointClient <x> <y> <z> <roll> <pitch> <yaw> <time> <option> <version> 
+<br/>
+//gdzie option="linear" lub "non-linear", a version = 1 lub 2
+ros2 run model ointServer 
