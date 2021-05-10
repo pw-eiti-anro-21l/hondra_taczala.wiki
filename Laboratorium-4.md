@@ -11,3 +11,5 @@ ros2 run model ointClient <x> <y> <z> <roll> <pitch> <yaw> <time> <option> <vers
 //gdzie option="linear" lub "non-linear", a version = 1 lub 2
 <br/>
 ros2 run model ointServer 
+<br/>
+Następnie w RVIZ włączamy lub wyłączamy różne topici w zależności od potrzeb.
