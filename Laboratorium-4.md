@@ -5,6 +5,8 @@ Rviz: `ros2 launch model jint.launch.py`<br>
 Service: `ros2 run model service`<br>
 Client: `ros2 run model client [translation first_rot second_rot time interpol_type]`<br>
 `interpol_type` = {linear, polynomial}<br>
+### Zaznaczona trajektoria:
+![trajektoria jint](https://i.imgur.com/RcANOoN.png)
 ## OINT
 ### Uruchomienie:
 w folderze głównym: . install/setup.bash
