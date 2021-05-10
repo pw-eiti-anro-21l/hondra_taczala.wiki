@@ -7,6 +7,15 @@ Client: `ros2 run model client [translation first_rot second_rot time interpol_t
 `interpol_type` = {linear, polynomial}<br>
 ### Zaznaczona trajektoria:
 ![trajektoria jint](https://i.imgur.com/RcANOoN.png)
+
+![translation](https://i.imgur.com/6eCnl9U.png)
+
+![first_rotation](https://i.imgur.com/hCo4Bfn.png)
+![first_translation](https://i.imgur.com/Uc20ovj.png)
+![translation](https://i.imgur.com/DI2MzHd.png)
+![second_translation](https://i.imgur.com/GB6bKJw.png)
+![second_rotation](https://i.imgur.com/kiRWwSf.png)
+
 ## OINT
 ### Uruchomienie:
 w folderze głównym: . install/setup.bash
@@ -21,12 +30,7 @@ ros2 run model ointServer
 <br/>
 Następnie w RVIZ włączamy lub wyłączamy różne topici w zależności od potrzeb.<br>
 ![z](https://i.imgur.com/ixACFTM.png)
-![translation](https://i.imgur.com/6eCnl9U.png)
 ![y](https://i.imgur.com/ykZSd4l.png)
 ![x](https://i.imgur.com/nT3zQyY.png)
-![first_rotation](https://i.imgur.com/hCo4Bfn.png)
-![first_translation](https://i.imgur.com/Uc20ovj.png)
-![translation](https://i.imgur.com/DI2MzHd.png)
-![second_translation](https://i.imgur.com/GB6bKJw.png)
-![second_rotation](https://i.imgur.com/kiRWwSf.png)
+
 ![sciezka michau](https://i.imgur.com/K5dTwHQ.png)
