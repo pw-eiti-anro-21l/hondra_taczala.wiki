@@ -19,4 +19,13 @@ ros2 run model ointClient <x> <y> <z> <roll> <pitch> <yaw> <time> <option> <vers
 <br/>
 ros2 run model ointServer 
 <br/>
-Następnie w RVIZ włączamy lub wyłączamy różne topici w zależności od potrzeb.
+Następnie w RVIZ włączamy lub wyłączamy różne topici w zależności od potrzeb.<br>
+![z](https://i.imgur.com/ixACFTM.png)
+![translation](https://i.imgur.com/6eCnl9U.png)
+![y](https://i.imgur.com/ykZSd4l.png)
+![x](https://i.imgur.com/nT3zQyY.png)
+![first_rotation](https://i.imgur.com/hCo4Bfn.png)
+![first_translation](https://i.imgur.com/Uc20ovj.png)
+![translation](https://i.imgur.com/DI2MzHd.png)
+![second_translation](https://i.imgur.com/GB6bKJw.png)
+![second_rotation](https://i.imgur.com/kiRWwSf.png)
