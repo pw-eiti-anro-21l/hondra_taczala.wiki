@@ -22,7 +22,7 @@ Wartości dla interpolacji liniowej<br/>
 ### Uruchomienie:
 w folderze głównym: . install/setup.bash
 następnie:
-ros2 launch model move
+ros2 launch model move.launch.py
 ### W kolejnych konsolach po użyciu source, włączamy następujące komendy:
 ros2 run model ointClient <x> <y> <z> <roll> <pitch> <yaw> <time> <option> <version> 
 <br/>
