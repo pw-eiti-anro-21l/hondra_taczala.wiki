@@ -30,6 +30,7 @@ ros2 run model ointClient <x> <y> <z> <roll> <pitch> <yaw> <time> <option> <vers
 <br/>
 ros2 run model ointServer 
 <br/>
+We włączonym wcześniej RVIZ, zmieniamy konfiguracje na interpolation.rviz<br/>
 Następnie w RVIZ włączamy lub wyłączamy różne topici w zależności od potrzeb.<br>
 Liniowe przebiegi analogiczne jak wyżej.
 <br/>
