@@ -11,8 +11,8 @@
 
 ### Elipsa
 `ros2 run model ointClient [x, y, z, r ,cokolwiek, cokolwiek, czas, circle, 1]`
-
-
+![elipsa](https://i.imgur.com/VCdx8j7.png
+)
 
 
 Wykresy dla x <-1,1>, y<3.1,3.2>, z<1,2>
