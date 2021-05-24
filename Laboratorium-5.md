@@ -4,14 +4,14 @@
 ## Realizacja zadanej trajektorii
 `ros2 launch model inv_kin.launch.py`
 <br></br>
-`ros2 run model ointService`
+`ros2 run inverse_kin ointService`
 ### Prostokąt
-`ros2 run model ointClient [x, y, z, x2, y2, z2, czas, opcja, 1]`
+`ros2 run inverse_kin ointClient [x, y, z, x2, y2, z2, czas, opcja, 1]`
 
 ![rectangle](https://i.imgur.com/BQlYrNa.png)
 
 ### Elipsa
-`ros2 run model ointClient [x, y, z, r ,cokolwiek, cokolwiek, czas, circle, 1]`
+`ros2 run inverse_kin ointClient [x, y, z, r ,cokolwiek, cokolwiek, czas, circle, 1]`
 ![elipsa](https://i.imgur.com/VCdx8j7.png
 )
 
