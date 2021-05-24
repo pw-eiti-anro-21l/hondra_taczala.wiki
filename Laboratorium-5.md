@@ -18,4 +18,4 @@
 Wykresy dla x <-1,1>, y<3.1,3.2>, z<1,2>
 ``
 ![Screenshot_from_2021-05-17_19-04-54](file:///home/michal/Pictures/plot.png)
-![rectangle](https://imgur.com/a/p86wIxz.png)
+![rectangle](https://i.imgur.com/JhxUOKC.png)
